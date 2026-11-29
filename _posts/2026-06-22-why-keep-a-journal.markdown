@@ -7,13 +7,13 @@ modified_date: 2026-11-29
 last_modified_at: 2026-11-29
 categories: journaling self-growth
 published: true
-description: "People keep a journal for two reasons: to get thoughts and feelings out of their head, and to work on themselves on purpose. Here's how both help."
+description: "Most reasons for keeping a journal come down to two: getting thoughts and feelings out of your head, and working on yourself on purpose. Here's how both help."
 image: /assets/img/why-journal.jpg
 ---
 
 ![Abstract image suggesting entries connected over time](/assets/img/why-journal.jpg)
 
-People keep a journal for two reasons. The first is to get thoughts and feelings out of their head, which eases stress and, over time, lets patterns show up by themselves. The second is to work on themselves on purpose, by setting intentions, looking back at how things went and adjusting. I think of these as passive and active journaling, and most people who stick with a journal end up doing some of both.
+Ask people why they keep a journal and you'll hear plenty of answers, but most of them come down to two. The first is to get thoughts and feelings out of their head, which eases stress and, over time, lets patterns show up by themselves. The second is to work on themselves on purpose, by setting intentions, looking back at how things went and adjusting. I think of these as passive and active journaling, and most people who stick with a journal end up doing some of both.
 
 My own reason sits on the active side, to be honest. I want to better myself, to speak up more easily and feel more confident out in the world. For most of my life I've boxed myself in as an introvert and a shy person, and maybe that's partly true, but the label feels limiting. I also have low days, and on those I have no interest in improving anything. I just need somewhere to put it all down, and that's the passive side doing its job.
 
